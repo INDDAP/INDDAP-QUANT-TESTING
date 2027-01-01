@@ -1,7 +1,23 @@
-# Inddap Quant — Android Testing Kit (`v3.1.0`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/iq_wordmark_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/iq_wordmark_light.png">
+    <img src="assets/iq_wordmark_dark.png" alt="Inddap Quant" width="460">
+  </picture>
+</p>
 
-**Zero-server NSE F&O research & auto-monitor that runs right on your Android phone.**  
-Built so you can practice and learn safely in **SIM mode** first — no login, no broker link, no server, 100% free.
+<h3 align="center">Inddap Quant — Android Testing Kit (<code>v3.1.0</code>)</h3>
+<p align="center">
+  Zero-server NSE F&amp;O research &amp; auto-monitor that runs right on your Android phone.<br>
+  Built so you can practice safely in <strong>SIM mode</strong> first — no login, no broker link, no server, 100% free.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-v3.1.0-10B981?style=flat-square" alt="Version v3.1.0">
+  <img src="https://img.shields.io/badge/Android-8.0%2B%20(%7E2.4%20MB)-059669?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
+  <img src="https://img.shields.io/badge/Default%20Mode-SIM%20Practice-22D3EE?style=flat-square" alt="SIM Practice Mode">
+  <img src="https://img.shields.io/badge/Privacy-Zero%20Login%20%7C%20On--Device-334155?style=flat-square" alt="Zero Login On-Device">
+</p>
 
 > **New to GitHub? Ignore the code and folders below — just tap the two download links right here:**
 >
